@@ -1,0 +1,128 @@
+[
+{
+  "directory": "/home/mohammad__/cpp/GemCascade/build",
+  "command": "/usr/bin/c++  -I/home/mohammad__/cpp/GemCascade/include -std=c++17 -o CMakeFiles/gem_cascade.dir/src/main.cpp.o -c /home/mohammad__/cpp/GemCascade/src/main.cpp",
+  "file": "/home/mohammad__/cpp/GemCascade/src/main.cpp",
+  "output": "CMakeFiles/gem_cascade.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/mohammad__/cpp/GemCascade/build",
+  "command": "/usr/bin/c++  -I/home/mohammad__/cpp/GemCascade/include -std=c++17 -o CMakeFiles/gem_cascade.dir/src/core/Gem.cpp.o -c /home/mohammad__/cpp/GemCascade/src/core/Gem.cpp",
+  "file": "/home/mohammad__/cpp/GemCascade/src/core/Gem.cpp",
+  "output": "CMakeFiles/gem_cascade.dir/src/core/Gem.cpp.o"
+},
+{
+  "directory": "/home/mohammad__/cpp/GemCascade/build",
+  "command": "/usr/bin/c++  -I/home/mohammad__/cpp/GemCascade/include -std=c++17 -o CMakeFiles/gem_cascade.dir/src/core/Match.cpp.o -c /home/mohammad__/cpp/GemCascade/src/core/Match.cpp",
+  "file": "/home/mohammad__/cpp/GemCascade/src/core/Match.cpp",
+  "output": "CMakeFiles/gem_cascade.dir/src/core/Match.cpp.o"
+},
+{
+  "directory": "/home/mohammad__/cpp/GemCascade/build",
+  "command": "/usr/bin/c++  -I/home/mohammad__/cpp/GemCascade/include -std=c++17 -o CMakeFiles/gem_cascade.dir/src/core/Board.cpp.o -c /home/mohammad__/cpp/GemCascade/src/core/Board.cpp",
+  "file": "/home/mohammad__/cpp/GemCascade/src/core/Board.cpp",
+  "output": "CMakeFiles/gem_cascade.dir/src/core/Board.cpp.o"
+},
+{
+  "directory": "/home/mohammad__/cpp/GemCascade/build",
+  "command": "/usr/bin/c++  -I/home/mohammad__/cpp/GemCascade/include -std=c++17 -o CMakeFiles/gem_cascade.dir/src/core/GameState.cpp.o -c /home/mohammad__/cpp/GemCascade/src/core/GameState.cpp",
+  "file": "/home/mohammad__/cpp/GemCascade/src/core/GameState.cpp",
+  "output": "CMakeFiles/gem_cascade.dir/src/core/GameState.cpp.o"
+},
+{
+  "directory": "/home/mohammad__/cpp/GemCascade/build",
+  "command": "/usr/bin/c++  -I/home/mohammad__/cpp/GemCascade/include -std=c++17 -o CMakeFiles/gem_cascade.dir/src/core/Game.cpp.o -c /home/mohammad__/cpp/GemCascade/src/core/Game.cpp",
+  "file": "/home/mohammad__/cpp/GemCascade/src/core/Game.cpp",
+  "output": "CMakeFiles/gem_cascade.dir/src/core/Game.cpp.o"
+},
+{
+  "directory": "/home/mohammad__/cpp/GemCascade/build",
+  "command": "/usr/bin/c++  -I/home/mohammad__/cpp/GemCascade/include -std=c++17 -o CMakeFiles/gem_cascade.dir/src/utils/Random.cpp.o -c /home/mohammad__/cpp/GemCascade/src/utils/Random.cpp",
+  "file": "/home/mohammad__/cpp/GemCascade/src/utils/Random.cpp",
+  "output": "CMakeFiles/gem_cascade.dir/src/utils/Random.cpp.o"
+},
+{
+  "directory": "/home/mohammad__/cpp/GemCascade/build",
+  "command": "/usr/bin/c++  -I/home/mohammad__/cpp/GemCascade/include -std=c++17 -o CMakeFiles/gem_cascade.dir/src/utils/Timer.cpp.o -c /home/mohammad__/cpp/GemCascade/src/utils/Timer.cpp",
+  "file": "/home/mohammad__/cpp/GemCascade/src/utils/Timer.cpp",
+  "output": "CMakeFiles/gem_cascade.dir/src/utils/Timer.cpp.o"
+},
+{
+  "directory": "/home/mohammad__/cpp/GemCascade/build",
+  "command": "/usr/bin/c++  -I/home/mohammad__/cpp/GemCascade/include -std=c++17 -o CMakeFiles/gem_cascade.dir/src/utils/ANSI.cpp.o -c /home/mohammad__/cpp/GemCascade/src/utils/ANSI.cpp",
+  "file": "/home/mohammad__/cpp/GemCascade/src/utils/ANSI.cpp",
+  "output": "CMakeFiles/gem_cascade.dir/src/utils/ANSI.cpp.o"
+},
+{
+  "directory": "/home/mohammad__/cpp/GemCascade/build",
+  "command": "/usr/bin/c++  -I/home/mohammad__/cpp/GemCascade/include -std=c++17 -o CMakeFiles/gem_cascade.dir/src/engine/MatchFinder.cpp.o -c /home/mohammad__/cpp/GemCascade/src/engine/MatchFinder.cpp",
+  "file": "/home/mohammad__/cpp/GemCascade/src/engine/MatchFinder.cpp",
+  "output": "CMakeFiles/gem_cascade.dir/src/engine/MatchFinder.cpp.o"
+},
+{
+  "directory": "/home/mohammad__/cpp/GemCascade/build",
+  "command": "/usr/bin/c++  -I/home/mohammad__/cpp/GemCascade/include -std=c++17 -o CMakeFiles/gem_cascade.dir/src/engine/MoveValidator.cpp.o -c /home/mohammad__/cpp/GemCascade/src/engine/MoveValidator.cpp",
+  "file": "/home/mohammad__/cpp/GemCascade/src/engine/MoveValidator.cpp",
+  "output": "CMakeFiles/gem_cascade.dir/src/engine/MoveValidator.cpp.o"
+},
+{
+  "directory": "/home/mohammad__/cpp/GemCascade/build",
+  "command": "/usr/bin/c++  -I/home/mohammad__/cpp/GemCascade/include -std=c++17 -o CMakeFiles/gem_cascade.dir/src/engine/GravityEngine.cpp.o -c /home/mohammad__/cpp/GemCascade/src/engine/GravityEngine.cpp",
+  "file": "/home/mohammad__/cpp/GemCascade/src/engine/GravityEngine.cpp",
+  "output": "CMakeFiles/gem_cascade.dir/src/engine/GravityEngine.cpp.o"
+},
+{
+  "directory": "/home/mohammad__/cpp/GemCascade/build",
+  "command": "/usr/bin/c++  -I/home/mohammad__/cpp/GemCascade/include -std=c++17 -o CMakeFiles/gem_cascade.dir/src/engine/ShuffleEngine.cpp.o -c /home/mohammad__/cpp/GemCascade/src/engine/ShuffleEngine.cpp",
+  "file": "/home/mohammad__/cpp/GemCascade/src/engine/ShuffleEngine.cpp",
+  "output": "CMakeFiles/gem_cascade.dir/src/engine/ShuffleEngine.cpp.o"
+},
+{
+  "directory": "/home/mohammad__/cpp/GemCascade/build",
+  "command": "/usr/bin/c++  -I/home/mohammad__/cpp/GemCascade/include -std=c++17 -o CMakeFiles/gem_cascade.dir/src/engine/ScoringSystem.cpp.o -c /home/mohammad__/cpp/GemCascade/src/engine/ScoringSystem.cpp",
+  "file": "/home/mohammad__/cpp/GemCascade/src/engine/ScoringSystem.cpp",
+  "output": "CMakeFiles/gem_cascade.dir/src/engine/ScoringSystem.cpp.o"
+},
+{
+  "directory": "/home/mohammad__/cpp/GemCascade/build",
+  "command": "/usr/bin/c++  -I/home/mohammad__/cpp/GemCascade/include -std=c++17 -o CMakeFiles/gem_cascade.dir/src/engine/HintSystem.cpp.o -c /home/mohammad__/cpp/GemCascade/src/engine/HintSystem.cpp",
+  "file": "/home/mohammad__/cpp/GemCascade/src/engine/HintSystem.cpp",
+  "output": "CMakeFiles/gem_cascade.dir/src/engine/HintSystem.cpp.o"
+},
+{
+  "directory": "/home/mohammad__/cpp/GemCascade/build",
+  "command": "/usr/bin/c++  -I/home/mohammad__/cpp/GemCascade/include -std=c++17 -o CMakeFiles/gem_cascade.dir/src/powerups/Bomb.cpp.o -c /home/mohammad__/cpp/GemCascade/src/powerups/Bomb.cpp",
+  "file": "/home/mohammad__/cpp/GemCascade/src/powerups/Bomb.cpp",
+  "output": "CMakeFiles/gem_cascade.dir/src/powerups/Bomb.cpp.o"
+},
+{
+  "directory": "/home/mohammad__/cpp/GemCascade/build",
+  "command": "/usr/bin/c++  -I/home/mohammad__/cpp/GemCascade/include -std=c++17 -o CMakeFiles/gem_cascade.dir/src/powerups/Rocket.cpp.o -c /home/mohammad__/cpp/GemCascade/src/powerups/Rocket.cpp",
+  "file": "/home/mohammad__/cpp/GemCascade/src/powerups/Rocket.cpp",
+  "output": "CMakeFiles/gem_cascade.dir/src/powerups/Rocket.cpp.o"
+},
+{
+  "directory": "/home/mohammad__/cpp/GemCascade/build",
+  "command": "/usr/bin/c++  -I/home/mohammad__/cpp/GemCascade/include -std=c++17 -o CMakeFiles/gem_cascade.dir/src/powerups/PowerUpManager.cpp.o -c /home/mohammad__/cpp/GemCascade/src/powerups/PowerUpManager.cpp",
+  "file": "/home/mohammad__/cpp/GemCascade/src/powerups/PowerUpManager.cpp",
+  "output": "CMakeFiles/gem_cascade.dir/src/powerups/PowerUpManager.cpp.o"
+},
+{
+  "directory": "/home/mohammad__/cpp/GemCascade/build",
+  "command": "/usr/bin/c++  -I/home/mohammad__/cpp/GemCascade/include -std=c++17 -o CMakeFiles/gem_cascade.dir/src/io/ConsoleUI.cpp.o -c /home/mohammad__/cpp/GemCascade/src/io/ConsoleUI.cpp",
+  "file": "/home/mohammad__/cpp/GemCascade/src/io/ConsoleUI.cpp",
+  "output": "CMakeFiles/gem_cascade.dir/src/io/ConsoleUI.cpp.o"
+},
+{
+  "directory": "/home/mohammad__/cpp/GemCascade/build",
+  "command": "/usr/bin/c++  -I/home/mohammad__/cpp/GemCascade/include -std=c++17 -o CMakeFiles/gem_cascade.dir/src/io/InputHandler.cpp.o -c /home/mohammad__/cpp/GemCascade/src/io/InputHandler.cpp",
+  "file": "/home/mohammad__/cpp/GemCascade/src/io/InputHandler.cpp",
+  "output": "CMakeFiles/gem_cascade.dir/src/io/InputHandler.cpp.o"
+},
+{
+  "directory": "/home/mohammad__/cpp/GemCascade/build",
+  "command": "/usr/bin/c++  -I/home/mohammad__/cpp/GemCascade/include -std=c++17 -o CMakeFiles/gem_cascade.dir/src/io/SaveManager.cpp.o -c /home/mohammad__/cpp/GemCascade/src/io/SaveManager.cpp",
+  "file": "/home/mohammad__/cpp/GemCascade/src/io/SaveManager.cpp",
+  "output": "CMakeFiles/gem_cascade.dir/src/io/SaveManager.cpp.o"
+}
+]
