@@ -8,8 +8,6 @@ file(REMOVE_RECURSE
   "CMakeFiles/gem_cascade.dir/src/core/GameState.cpp.o.d"
   "CMakeFiles/gem_cascade.dir/src/core/Gem.cpp.o"
   "CMakeFiles/gem_cascade.dir/src/core/Gem.cpp.o.d"
-  "CMakeFiles/gem_cascade.dir/src/core/Match.cpp.o"
-  "CMakeFiles/gem_cascade.dir/src/core/Match.cpp.o.d"
   "CMakeFiles/gem_cascade.dir/src/engine/GravityEngine.cpp.o"
   "CMakeFiles/gem_cascade.dir/src/engine/GravityEngine.cpp.o.d"
   "CMakeFiles/gem_cascade.dir/src/engine/HintSystem.cpp.o"

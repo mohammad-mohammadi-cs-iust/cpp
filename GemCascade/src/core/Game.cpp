@@ -53,13 +53,6 @@ void Game::loadLastGame() {
     }
 }
 
-void Game::gameLoop() {
-    while (running) {
-        ui.renderGame(state, "");
-        handlePlayerCommand();
-    }
-}
-
 void Game::handlePlayerCommand() {
     PlayerCommand cmd = inputHandler.readCommand();
     

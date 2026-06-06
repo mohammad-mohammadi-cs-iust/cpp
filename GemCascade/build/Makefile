@@ -225,30 +225,6 @@ src/core/Gem.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/gem_cascade.dir/build.make CMakeFiles/gem_cascade.dir/src/core/Gem.cpp.s
 .PHONY : src/core/Gem.cpp.s
 
-src/core/Match.o: src/core/Match.cpp.o
-.PHONY : src/core/Match.o
-
-# target to build an object file
-src/core/Match.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/gem_cascade.dir/build.make CMakeFiles/gem_cascade.dir/src/core/Match.cpp.o
-.PHONY : src/core/Match.cpp.o
-
-src/core/Match.i: src/core/Match.cpp.i
-.PHONY : src/core/Match.i
-
-# target to preprocess a source file
-src/core/Match.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/gem_cascade.dir/build.make CMakeFiles/gem_cascade.dir/src/core/Match.cpp.i
-.PHONY : src/core/Match.cpp.i
-
-src/core/Match.s: src/core/Match.cpp.s
-.PHONY : src/core/Match.s
-
-# target to generate assembly for a file
-src/core/Match.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/gem_cascade.dir/build.make CMakeFiles/gem_cascade.dir/src/core/Match.cpp.s
-.PHONY : src/core/Match.cpp.s
-
 src/engine/GravityEngine.o: src/engine/GravityEngine.cpp.o
 .PHONY : src/engine/GravityEngine.o
 
@@ -654,9 +630,6 @@ help:
 	@echo "... src/core/Gem.o"
 	@echo "... src/core/Gem.i"
 	@echo "... src/core/Gem.s"
-	@echo "... src/core/Match.o"
-	@echo "... src/core/Match.i"
-	@echo "... src/core/Match.s"
 	@echo "... src/engine/GravityEngine.o"
 	@echo "... src/engine/GravityEngine.i"
 	@echo "... src/engine/GravityEngine.s"

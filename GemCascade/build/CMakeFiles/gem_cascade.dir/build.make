@@ -100,24 +100,10 @@ CMakeFiles/gem_cascade.dir/src/core/Gem.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/gem_cascade.dir/src/core/Gem.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mohammad__/cpp/GemCascade/src/core/Gem.cpp -o CMakeFiles/gem_cascade.dir/src/core/Gem.cpp.s
 
-CMakeFiles/gem_cascade.dir/src/core/Match.cpp.o: CMakeFiles/gem_cascade.dir/flags.make
-CMakeFiles/gem_cascade.dir/src/core/Match.cpp.o: /home/mohammad__/cpp/GemCascade/src/core/Match.cpp
-CMakeFiles/gem_cascade.dir/src/core/Match.cpp.o: CMakeFiles/gem_cascade.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mohammad__/cpp/GemCascade/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/gem_cascade.dir/src/core/Match.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/gem_cascade.dir/src/core/Match.cpp.o -MF CMakeFiles/gem_cascade.dir/src/core/Match.cpp.o.d -o CMakeFiles/gem_cascade.dir/src/core/Match.cpp.o -c /home/mohammad__/cpp/GemCascade/src/core/Match.cpp
-
-CMakeFiles/gem_cascade.dir/src/core/Match.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/gem_cascade.dir/src/core/Match.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mohammad__/cpp/GemCascade/src/core/Match.cpp > CMakeFiles/gem_cascade.dir/src/core/Match.cpp.i
-
-CMakeFiles/gem_cascade.dir/src/core/Match.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/gem_cascade.dir/src/core/Match.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mohammad__/cpp/GemCascade/src/core/Match.cpp -o CMakeFiles/gem_cascade.dir/src/core/Match.cpp.s
-
 CMakeFiles/gem_cascade.dir/src/core/Board.cpp.o: CMakeFiles/gem_cascade.dir/flags.make
 CMakeFiles/gem_cascade.dir/src/core/Board.cpp.o: /home/mohammad__/cpp/GemCascade/src/core/Board.cpp
 CMakeFiles/gem_cascade.dir/src/core/Board.cpp.o: CMakeFiles/gem_cascade.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mohammad__/cpp/GemCascade/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/gem_cascade.dir/src/core/Board.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mohammad__/cpp/GemCascade/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/gem_cascade.dir/src/core/Board.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/gem_cascade.dir/src/core/Board.cpp.o -MF CMakeFiles/gem_cascade.dir/src/core/Board.cpp.o.d -o CMakeFiles/gem_cascade.dir/src/core/Board.cpp.o -c /home/mohammad__/cpp/GemCascade/src/core/Board.cpp
 
 CMakeFiles/gem_cascade.dir/src/core/Board.cpp.i: cmake_force
@@ -131,7 +117,7 @@ CMakeFiles/gem_cascade.dir/src/core/Board.cpp.s: cmake_force
 CMakeFiles/gem_cascade.dir/src/core/GameState.cpp.o: CMakeFiles/gem_cascade.dir/flags.make
 CMakeFiles/gem_cascade.dir/src/core/GameState.cpp.o: /home/mohammad__/cpp/GemCascade/src/core/GameState.cpp
 CMakeFiles/gem_cascade.dir/src/core/GameState.cpp.o: CMakeFiles/gem_cascade.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mohammad__/cpp/GemCascade/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/gem_cascade.dir/src/core/GameState.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mohammad__/cpp/GemCascade/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/gem_cascade.dir/src/core/GameState.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/gem_cascade.dir/src/core/GameState.cpp.o -MF CMakeFiles/gem_cascade.dir/src/core/GameState.cpp.o.d -o CMakeFiles/gem_cascade.dir/src/core/GameState.cpp.o -c /home/mohammad__/cpp/GemCascade/src/core/GameState.cpp
 
 CMakeFiles/gem_cascade.dir/src/core/GameState.cpp.i: cmake_force
@@ -145,7 +131,7 @@ CMakeFiles/gem_cascade.dir/src/core/GameState.cpp.s: cmake_force
 CMakeFiles/gem_cascade.dir/src/core/Game.cpp.o: CMakeFiles/gem_cascade.dir/flags.make
 CMakeFiles/gem_cascade.dir/src/core/Game.cpp.o: /home/mohammad__/cpp/GemCascade/src/core/Game.cpp
 CMakeFiles/gem_cascade.dir/src/core/Game.cpp.o: CMakeFiles/gem_cascade.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mohammad__/cpp/GemCascade/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/gem_cascade.dir/src/core/Game.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mohammad__/cpp/GemCascade/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/gem_cascade.dir/src/core/Game.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/gem_cascade.dir/src/core/Game.cpp.o -MF CMakeFiles/gem_cascade.dir/src/core/Game.cpp.o.d -o CMakeFiles/gem_cascade.dir/src/core/Game.cpp.o -c /home/mohammad__/cpp/GemCascade/src/core/Game.cpp
 
 CMakeFiles/gem_cascade.dir/src/core/Game.cpp.i: cmake_force
@@ -159,7 +145,7 @@ CMakeFiles/gem_cascade.dir/src/core/Game.cpp.s: cmake_force
 CMakeFiles/gem_cascade.dir/src/utils/Random.cpp.o: CMakeFiles/gem_cascade.dir/flags.make
 CMakeFiles/gem_cascade.dir/src/utils/Random.cpp.o: /home/mohammad__/cpp/GemCascade/src/utils/Random.cpp
 CMakeFiles/gem_cascade.dir/src/utils/Random.cpp.o: CMakeFiles/gem_cascade.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mohammad__/cpp/GemCascade/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/gem_cascade.dir/src/utils/Random.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mohammad__/cpp/GemCascade/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/gem_cascade.dir/src/utils/Random.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/gem_cascade.dir/src/utils/Random.cpp.o -MF CMakeFiles/gem_cascade.dir/src/utils/Random.cpp.o.d -o CMakeFiles/gem_cascade.dir/src/utils/Random.cpp.o -c /home/mohammad__/cpp/GemCascade/src/utils/Random.cpp
 
 CMakeFiles/gem_cascade.dir/src/utils/Random.cpp.i: cmake_force
@@ -173,7 +159,7 @@ CMakeFiles/gem_cascade.dir/src/utils/Random.cpp.s: cmake_force
 CMakeFiles/gem_cascade.dir/src/utils/Timer.cpp.o: CMakeFiles/gem_cascade.dir/flags.make
 CMakeFiles/gem_cascade.dir/src/utils/Timer.cpp.o: /home/mohammad__/cpp/GemCascade/src/utils/Timer.cpp
 CMakeFiles/gem_cascade.dir/src/utils/Timer.cpp.o: CMakeFiles/gem_cascade.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mohammad__/cpp/GemCascade/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/gem_cascade.dir/src/utils/Timer.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mohammad__/cpp/GemCascade/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/gem_cascade.dir/src/utils/Timer.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/gem_cascade.dir/src/utils/Timer.cpp.o -MF CMakeFiles/gem_cascade.dir/src/utils/Timer.cpp.o.d -o CMakeFiles/gem_cascade.dir/src/utils/Timer.cpp.o -c /home/mohammad__/cpp/GemCascade/src/utils/Timer.cpp
 
 CMakeFiles/gem_cascade.dir/src/utils/Timer.cpp.i: cmake_force
@@ -187,7 +173,7 @@ CMakeFiles/gem_cascade.dir/src/utils/Timer.cpp.s: cmake_force
 CMakeFiles/gem_cascade.dir/src/utils/ANSI.cpp.o: CMakeFiles/gem_cascade.dir/flags.make
 CMakeFiles/gem_cascade.dir/src/utils/ANSI.cpp.o: /home/mohammad__/cpp/GemCascade/src/utils/ANSI.cpp
 CMakeFiles/gem_cascade.dir/src/utils/ANSI.cpp.o: CMakeFiles/gem_cascade.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mohammad__/cpp/GemCascade/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/gem_cascade.dir/src/utils/ANSI.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mohammad__/cpp/GemCascade/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/gem_cascade.dir/src/utils/ANSI.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/gem_cascade.dir/src/utils/ANSI.cpp.o -MF CMakeFiles/gem_cascade.dir/src/utils/ANSI.cpp.o.d -o CMakeFiles/gem_cascade.dir/src/utils/ANSI.cpp.o -c /home/mohammad__/cpp/GemCascade/src/utils/ANSI.cpp
 
 CMakeFiles/gem_cascade.dir/src/utils/ANSI.cpp.i: cmake_force
@@ -201,7 +187,7 @@ CMakeFiles/gem_cascade.dir/src/utils/ANSI.cpp.s: cmake_force
 CMakeFiles/gem_cascade.dir/src/engine/MatchFinder.cpp.o: CMakeFiles/gem_cascade.dir/flags.make
 CMakeFiles/gem_cascade.dir/src/engine/MatchFinder.cpp.o: /home/mohammad__/cpp/GemCascade/src/engine/MatchFinder.cpp
 CMakeFiles/gem_cascade.dir/src/engine/MatchFinder.cpp.o: CMakeFiles/gem_cascade.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mohammad__/cpp/GemCascade/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/gem_cascade.dir/src/engine/MatchFinder.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mohammad__/cpp/GemCascade/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/gem_cascade.dir/src/engine/MatchFinder.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/gem_cascade.dir/src/engine/MatchFinder.cpp.o -MF CMakeFiles/gem_cascade.dir/src/engine/MatchFinder.cpp.o.d -o CMakeFiles/gem_cascade.dir/src/engine/MatchFinder.cpp.o -c /home/mohammad__/cpp/GemCascade/src/engine/MatchFinder.cpp
 
 CMakeFiles/gem_cascade.dir/src/engine/MatchFinder.cpp.i: cmake_force
@@ -215,7 +201,7 @@ CMakeFiles/gem_cascade.dir/src/engine/MatchFinder.cpp.s: cmake_force
 CMakeFiles/gem_cascade.dir/src/engine/MoveValidator.cpp.o: CMakeFiles/gem_cascade.dir/flags.make
 CMakeFiles/gem_cascade.dir/src/engine/MoveValidator.cpp.o: /home/mohammad__/cpp/GemCascade/src/engine/MoveValidator.cpp
 CMakeFiles/gem_cascade.dir/src/engine/MoveValidator.cpp.o: CMakeFiles/gem_cascade.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mohammad__/cpp/GemCascade/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/gem_cascade.dir/src/engine/MoveValidator.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mohammad__/cpp/GemCascade/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/gem_cascade.dir/src/engine/MoveValidator.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/gem_cascade.dir/src/engine/MoveValidator.cpp.o -MF CMakeFiles/gem_cascade.dir/src/engine/MoveValidator.cpp.o.d -o CMakeFiles/gem_cascade.dir/src/engine/MoveValidator.cpp.o -c /home/mohammad__/cpp/GemCascade/src/engine/MoveValidator.cpp
 
 CMakeFiles/gem_cascade.dir/src/engine/MoveValidator.cpp.i: cmake_force
@@ -229,7 +215,7 @@ CMakeFiles/gem_cascade.dir/src/engine/MoveValidator.cpp.s: cmake_force
 CMakeFiles/gem_cascade.dir/src/engine/GravityEngine.cpp.o: CMakeFiles/gem_cascade.dir/flags.make
 CMakeFiles/gem_cascade.dir/src/engine/GravityEngine.cpp.o: /home/mohammad__/cpp/GemCascade/src/engine/GravityEngine.cpp
 CMakeFiles/gem_cascade.dir/src/engine/GravityEngine.cpp.o: CMakeFiles/gem_cascade.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mohammad__/cpp/GemCascade/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/gem_cascade.dir/src/engine/GravityEngine.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mohammad__/cpp/GemCascade/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/gem_cascade.dir/src/engine/GravityEngine.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/gem_cascade.dir/src/engine/GravityEngine.cpp.o -MF CMakeFiles/gem_cascade.dir/src/engine/GravityEngine.cpp.o.d -o CMakeFiles/gem_cascade.dir/src/engine/GravityEngine.cpp.o -c /home/mohammad__/cpp/GemCascade/src/engine/GravityEngine.cpp
 
 CMakeFiles/gem_cascade.dir/src/engine/GravityEngine.cpp.i: cmake_force
@@ -243,7 +229,7 @@ CMakeFiles/gem_cascade.dir/src/engine/GravityEngine.cpp.s: cmake_force
 CMakeFiles/gem_cascade.dir/src/engine/ShuffleEngine.cpp.o: CMakeFiles/gem_cascade.dir/flags.make
 CMakeFiles/gem_cascade.dir/src/engine/ShuffleEngine.cpp.o: /home/mohammad__/cpp/GemCascade/src/engine/ShuffleEngine.cpp
 CMakeFiles/gem_cascade.dir/src/engine/ShuffleEngine.cpp.o: CMakeFiles/gem_cascade.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mohammad__/cpp/GemCascade/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/gem_cascade.dir/src/engine/ShuffleEngine.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mohammad__/cpp/GemCascade/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/gem_cascade.dir/src/engine/ShuffleEngine.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/gem_cascade.dir/src/engine/ShuffleEngine.cpp.o -MF CMakeFiles/gem_cascade.dir/src/engine/ShuffleEngine.cpp.o.d -o CMakeFiles/gem_cascade.dir/src/engine/ShuffleEngine.cpp.o -c /home/mohammad__/cpp/GemCascade/src/engine/ShuffleEngine.cpp
 
 CMakeFiles/gem_cascade.dir/src/engine/ShuffleEngine.cpp.i: cmake_force
@@ -257,7 +243,7 @@ CMakeFiles/gem_cascade.dir/src/engine/ShuffleEngine.cpp.s: cmake_force
 CMakeFiles/gem_cascade.dir/src/engine/ScoringSystem.cpp.o: CMakeFiles/gem_cascade.dir/flags.make
 CMakeFiles/gem_cascade.dir/src/engine/ScoringSystem.cpp.o: /home/mohammad__/cpp/GemCascade/src/engine/ScoringSystem.cpp
 CMakeFiles/gem_cascade.dir/src/engine/ScoringSystem.cpp.o: CMakeFiles/gem_cascade.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mohammad__/cpp/GemCascade/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/gem_cascade.dir/src/engine/ScoringSystem.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mohammad__/cpp/GemCascade/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/gem_cascade.dir/src/engine/ScoringSystem.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/gem_cascade.dir/src/engine/ScoringSystem.cpp.o -MF CMakeFiles/gem_cascade.dir/src/engine/ScoringSystem.cpp.o.d -o CMakeFiles/gem_cascade.dir/src/engine/ScoringSystem.cpp.o -c /home/mohammad__/cpp/GemCascade/src/engine/ScoringSystem.cpp
 
 CMakeFiles/gem_cascade.dir/src/engine/ScoringSystem.cpp.i: cmake_force
@@ -271,7 +257,7 @@ CMakeFiles/gem_cascade.dir/src/engine/ScoringSystem.cpp.s: cmake_force
 CMakeFiles/gem_cascade.dir/src/engine/HintSystem.cpp.o: CMakeFiles/gem_cascade.dir/flags.make
 CMakeFiles/gem_cascade.dir/src/engine/HintSystem.cpp.o: /home/mohammad__/cpp/GemCascade/src/engine/HintSystem.cpp
 CMakeFiles/gem_cascade.dir/src/engine/HintSystem.cpp.o: CMakeFiles/gem_cascade.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mohammad__/cpp/GemCascade/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/gem_cascade.dir/src/engine/HintSystem.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mohammad__/cpp/GemCascade/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/gem_cascade.dir/src/engine/HintSystem.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/gem_cascade.dir/src/engine/HintSystem.cpp.o -MF CMakeFiles/gem_cascade.dir/src/engine/HintSystem.cpp.o.d -o CMakeFiles/gem_cascade.dir/src/engine/HintSystem.cpp.o -c /home/mohammad__/cpp/GemCascade/src/engine/HintSystem.cpp
 
 CMakeFiles/gem_cascade.dir/src/engine/HintSystem.cpp.i: cmake_force
@@ -285,7 +271,7 @@ CMakeFiles/gem_cascade.dir/src/engine/HintSystem.cpp.s: cmake_force
 CMakeFiles/gem_cascade.dir/src/powerups/Bomb.cpp.o: CMakeFiles/gem_cascade.dir/flags.make
 CMakeFiles/gem_cascade.dir/src/powerups/Bomb.cpp.o: /home/mohammad__/cpp/GemCascade/src/powerups/Bomb.cpp
 CMakeFiles/gem_cascade.dir/src/powerups/Bomb.cpp.o: CMakeFiles/gem_cascade.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mohammad__/cpp/GemCascade/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/gem_cascade.dir/src/powerups/Bomb.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mohammad__/cpp/GemCascade/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/gem_cascade.dir/src/powerups/Bomb.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/gem_cascade.dir/src/powerups/Bomb.cpp.o -MF CMakeFiles/gem_cascade.dir/src/powerups/Bomb.cpp.o.d -o CMakeFiles/gem_cascade.dir/src/powerups/Bomb.cpp.o -c /home/mohammad__/cpp/GemCascade/src/powerups/Bomb.cpp
 
 CMakeFiles/gem_cascade.dir/src/powerups/Bomb.cpp.i: cmake_force
@@ -299,7 +285,7 @@ CMakeFiles/gem_cascade.dir/src/powerups/Bomb.cpp.s: cmake_force
 CMakeFiles/gem_cascade.dir/src/powerups/Rocket.cpp.o: CMakeFiles/gem_cascade.dir/flags.make
 CMakeFiles/gem_cascade.dir/src/powerups/Rocket.cpp.o: /home/mohammad__/cpp/GemCascade/src/powerups/Rocket.cpp
 CMakeFiles/gem_cascade.dir/src/powerups/Rocket.cpp.o: CMakeFiles/gem_cascade.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mohammad__/cpp/GemCascade/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/gem_cascade.dir/src/powerups/Rocket.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mohammad__/cpp/GemCascade/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/gem_cascade.dir/src/powerups/Rocket.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/gem_cascade.dir/src/powerups/Rocket.cpp.o -MF CMakeFiles/gem_cascade.dir/src/powerups/Rocket.cpp.o.d -o CMakeFiles/gem_cascade.dir/src/powerups/Rocket.cpp.o -c /home/mohammad__/cpp/GemCascade/src/powerups/Rocket.cpp
 
 CMakeFiles/gem_cascade.dir/src/powerups/Rocket.cpp.i: cmake_force
@@ -313,7 +299,7 @@ CMakeFiles/gem_cascade.dir/src/powerups/Rocket.cpp.s: cmake_force
 CMakeFiles/gem_cascade.dir/src/powerups/PowerUpManager.cpp.o: CMakeFiles/gem_cascade.dir/flags.make
 CMakeFiles/gem_cascade.dir/src/powerups/PowerUpManager.cpp.o: /home/mohammad__/cpp/GemCascade/src/powerups/PowerUpManager.cpp
 CMakeFiles/gem_cascade.dir/src/powerups/PowerUpManager.cpp.o: CMakeFiles/gem_cascade.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mohammad__/cpp/GemCascade/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/gem_cascade.dir/src/powerups/PowerUpManager.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mohammad__/cpp/GemCascade/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/gem_cascade.dir/src/powerups/PowerUpManager.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/gem_cascade.dir/src/powerups/PowerUpManager.cpp.o -MF CMakeFiles/gem_cascade.dir/src/powerups/PowerUpManager.cpp.o.d -o CMakeFiles/gem_cascade.dir/src/powerups/PowerUpManager.cpp.o -c /home/mohammad__/cpp/GemCascade/src/powerups/PowerUpManager.cpp
 
 CMakeFiles/gem_cascade.dir/src/powerups/PowerUpManager.cpp.i: cmake_force
@@ -327,7 +313,7 @@ CMakeFiles/gem_cascade.dir/src/powerups/PowerUpManager.cpp.s: cmake_force
 CMakeFiles/gem_cascade.dir/src/io/ConsoleUI.cpp.o: CMakeFiles/gem_cascade.dir/flags.make
 CMakeFiles/gem_cascade.dir/src/io/ConsoleUI.cpp.o: /home/mohammad__/cpp/GemCascade/src/io/ConsoleUI.cpp
 CMakeFiles/gem_cascade.dir/src/io/ConsoleUI.cpp.o: CMakeFiles/gem_cascade.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mohammad__/cpp/GemCascade/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object CMakeFiles/gem_cascade.dir/src/io/ConsoleUI.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mohammad__/cpp/GemCascade/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/gem_cascade.dir/src/io/ConsoleUI.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/gem_cascade.dir/src/io/ConsoleUI.cpp.o -MF CMakeFiles/gem_cascade.dir/src/io/ConsoleUI.cpp.o.d -o CMakeFiles/gem_cascade.dir/src/io/ConsoleUI.cpp.o -c /home/mohammad__/cpp/GemCascade/src/io/ConsoleUI.cpp
 
 CMakeFiles/gem_cascade.dir/src/io/ConsoleUI.cpp.i: cmake_force
@@ -341,7 +327,7 @@ CMakeFiles/gem_cascade.dir/src/io/ConsoleUI.cpp.s: cmake_force
 CMakeFiles/gem_cascade.dir/src/io/InputHandler.cpp.o: CMakeFiles/gem_cascade.dir/flags.make
 CMakeFiles/gem_cascade.dir/src/io/InputHandler.cpp.o: /home/mohammad__/cpp/GemCascade/src/io/InputHandler.cpp
 CMakeFiles/gem_cascade.dir/src/io/InputHandler.cpp.o: CMakeFiles/gem_cascade.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mohammad__/cpp/GemCascade/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/gem_cascade.dir/src/io/InputHandler.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mohammad__/cpp/GemCascade/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object CMakeFiles/gem_cascade.dir/src/io/InputHandler.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/gem_cascade.dir/src/io/InputHandler.cpp.o -MF CMakeFiles/gem_cascade.dir/src/io/InputHandler.cpp.o.d -o CMakeFiles/gem_cascade.dir/src/io/InputHandler.cpp.o -c /home/mohammad__/cpp/GemCascade/src/io/InputHandler.cpp
 
 CMakeFiles/gem_cascade.dir/src/io/InputHandler.cpp.i: cmake_force
@@ -355,7 +341,7 @@ CMakeFiles/gem_cascade.dir/src/io/InputHandler.cpp.s: cmake_force
 CMakeFiles/gem_cascade.dir/src/io/SaveManager.cpp.o: CMakeFiles/gem_cascade.dir/flags.make
 CMakeFiles/gem_cascade.dir/src/io/SaveManager.cpp.o: /home/mohammad__/cpp/GemCascade/src/io/SaveManager.cpp
 CMakeFiles/gem_cascade.dir/src/io/SaveManager.cpp.o: CMakeFiles/gem_cascade.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mohammad__/cpp/GemCascade/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object CMakeFiles/gem_cascade.dir/src/io/SaveManager.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/mohammad__/cpp/GemCascade/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/gem_cascade.dir/src/io/SaveManager.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/gem_cascade.dir/src/io/SaveManager.cpp.o -MF CMakeFiles/gem_cascade.dir/src/io/SaveManager.cpp.o.d -o CMakeFiles/gem_cascade.dir/src/io/SaveManager.cpp.o -c /home/mohammad__/cpp/GemCascade/src/io/SaveManager.cpp
 
 CMakeFiles/gem_cascade.dir/src/io/SaveManager.cpp.i: cmake_force
@@ -370,7 +356,6 @@ CMakeFiles/gem_cascade.dir/src/io/SaveManager.cpp.s: cmake_force
 gem_cascade_OBJECTS = \
 "CMakeFiles/gem_cascade.dir/src/main.cpp.o" \
 "CMakeFiles/gem_cascade.dir/src/core/Gem.cpp.o" \
-"CMakeFiles/gem_cascade.dir/src/core/Match.cpp.o" \
 "CMakeFiles/gem_cascade.dir/src/core/Board.cpp.o" \
 "CMakeFiles/gem_cascade.dir/src/core/GameState.cpp.o" \
 "CMakeFiles/gem_cascade.dir/src/core/Game.cpp.o" \
@@ -395,7 +380,6 @@ gem_cascade_EXTERNAL_OBJECTS =
 
 bin/gem_cascade: CMakeFiles/gem_cascade.dir/src/main.cpp.o
 bin/gem_cascade: CMakeFiles/gem_cascade.dir/src/core/Gem.cpp.o
-bin/gem_cascade: CMakeFiles/gem_cascade.dir/src/core/Match.cpp.o
 bin/gem_cascade: CMakeFiles/gem_cascade.dir/src/core/Board.cpp.o
 bin/gem_cascade: CMakeFiles/gem_cascade.dir/src/core/GameState.cpp.o
 bin/gem_cascade: CMakeFiles/gem_cascade.dir/src/core/Game.cpp.o
@@ -417,7 +401,7 @@ bin/gem_cascade: CMakeFiles/gem_cascade.dir/src/io/SaveManager.cpp.o
 bin/gem_cascade: CMakeFiles/gem_cascade.dir/build.make
 bin/gem_cascade: CMakeFiles/gem_cascade.dir/compiler_depend.ts
 bin/gem_cascade: CMakeFiles/gem_cascade.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/mohammad__/cpp/GemCascade/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Linking CXX executable bin/gem_cascade"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/mohammad__/cpp/GemCascade/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Linking CXX executable bin/gem_cascade"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/gem_cascade.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

@@ -13,12 +13,6 @@
 },
 {
   "directory": "/home/mohammad__/cpp/GemCascade/build",
-  "command": "/usr/bin/c++  -I/home/mohammad__/cpp/GemCascade/include -std=c++17 -o CMakeFiles/gem_cascade.dir/src/core/Match.cpp.o -c /home/mohammad__/cpp/GemCascade/src/core/Match.cpp",
-  "file": "/home/mohammad__/cpp/GemCascade/src/core/Match.cpp",
-  "output": "CMakeFiles/gem_cascade.dir/src/core/Match.cpp.o"
-},
-{
-  "directory": "/home/mohammad__/cpp/GemCascade/build",
   "command": "/usr/bin/c++  -I/home/mohammad__/cpp/GemCascade/include -std=c++17 -o CMakeFiles/gem_cascade.dir/src/core/Board.cpp.o -c /home/mohammad__/cpp/GemCascade/src/core/Board.cpp",
   "file": "/home/mohammad__/cpp/GemCascade/src/core/Board.cpp",
   "output": "CMakeFiles/gem_cascade.dir/src/core/Board.cpp.o"
