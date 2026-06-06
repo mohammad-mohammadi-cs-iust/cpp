@@ -63,4 +63,4 @@ std::string colorize(const std::string& text, int typeId) {
     return color + text + reset();
 }
 
-} // namespace ANSI
+}

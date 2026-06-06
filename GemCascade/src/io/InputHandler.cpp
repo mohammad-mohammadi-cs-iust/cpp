@@ -8,7 +8,7 @@ PlayerCommand InputHandler::readCommand() const {
     std::string input;
     std::getline(std::cin, input);
     
-    // تبدیل به حروف کوچک
+
     std::transform(input.begin(), input.end(), input.begin(), ::tolower);
     
     return parseCommand(input);

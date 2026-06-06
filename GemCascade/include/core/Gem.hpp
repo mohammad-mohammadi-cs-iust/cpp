@@ -22,6 +22,6 @@ public:
 
     bool operator==(const Gem& other) const;
     
-    // متد استاتیک برای گرفتن symbol پیش‌فرض یک typeId
+
     static char getDefaultSymbolForType(int typeId);
 };

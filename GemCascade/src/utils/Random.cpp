@@ -14,7 +14,7 @@ int Random::randomInt(int min, int max) {
 }
 
 char Random::symbolForType(int typeId) {
-    // نقشه نوع مهره‌ها به کاراکترهای جذاب‌تر
+    
     const char symbols[] = {
         '@',   // typeId 0
         '#',   // typeId 1

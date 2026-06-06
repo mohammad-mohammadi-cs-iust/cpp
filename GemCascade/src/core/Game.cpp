@@ -119,7 +119,7 @@ void Game::handleMove(const Position& first, const Position& second) {
         return;
     }
     
-    // اجرای حرکت
+    
     state.getBoard().swapGems(first, second);
     resolveBoardAfterMove();
 }
@@ -127,7 +127,7 @@ void Game::handleMove(const Position& first, const Position& second) {
 void Game::resolveBoardAfterMove() {
     processChainReactions(1);
     checkAndResolveDeadlock();
-    saveGame(); // اتو سیو بعد از هر حرکت معتبر
+    saveGame();
 }
 
 void Game::processChainReactions(int chainIndex) {
@@ -139,26 +139,26 @@ void Game::processChainReactions(int chainIndex) {
     
     auto cellsToRemove = matchFinder.getCellsToRemove(state.getBoard(), matches);
     
-    // نمایش سلول‌های حذف شده
+    
     ui.renderBoardWithRemovedCells(state.getBoard(), cellsToRemove, state, 
                                    "Chain " + std::to_string(chainIndex));
     ui.waitHalfSecond();
     
-    // حذف سلول‌ها
+    
     for (const auto& pos : cellsToRemove) {
         state.getBoard().markEmpty(pos);
     }
     
-    // محاسبه امتیاز
+    
     int gainedScore = scoringSystem.calculateScore(static_cast<int>(cellsToRemove.size()), chainIndex);
     state.addScore(gainedScore);
     
-    // اعمال جاذبه
+    
     gravityEngine.applyGravity(state.getBoard());
     ui.renderGame(state, "Chain " + std::to_string(chainIndex) + " | +" + std::to_string(gainedScore) + " pts");
     ui.waitHalfSecond();
     
-    // ادامه زنجیره
+    
     processChainReactions(chainIndex + 1);
 }
 
@@ -228,7 +228,7 @@ void Game::handleHint() {
     ui.waitHalfSecond();
 }
 
-// اضافه کردن این تابع به Game.cpp و فراخوانی در gameLoop
+
 
 void Game::gameLoop() {
     state.startTimer();

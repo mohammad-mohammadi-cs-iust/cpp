@@ -7,7 +7,7 @@
 SaveManager::SaveManager(const std::string& path) : savePath(path) {}
 
 bool SaveManager::save(const GameState& state) const {
-    // ایجاد دایرکتوری saves اگر وجود ندارد
+    
     std::filesystem::create_directories("saves");
     
     std::ofstream file(savePath);

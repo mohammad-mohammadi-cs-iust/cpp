@@ -38,6 +38,6 @@ public:
     std::string serialize() const;
     void deserialize(const std::vector<std::string>& lines);
 
-    // اضافه برای نمایش در فاز ۱
+
     void display() const;
 };

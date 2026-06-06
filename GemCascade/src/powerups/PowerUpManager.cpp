@@ -27,9 +27,7 @@ std::set<Position> PowerUpManager::useBomb(GameState& state, const Position& cen
         return {};  // بمبی برای استفاده نیست
     }
     
-    // در اینجا فقط سلول‌های متاثر را برمی‌گردانیم
-    // خود حذف توسط Game انجام می‌شود
-    state.addBomb(-1);  // یک عدد از موجودی کم می‌شود
+    state.addBomb(-1);  
     return Bomb::getAffectedCells(state.getBoard(), center);
 }
 

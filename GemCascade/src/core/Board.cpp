@@ -106,7 +106,7 @@ void Board::deserialize(const std::vector<std::string>& lines) {
     for (size_t r = 0; r < lines.size() && r < grid.size(); ++r) {
         for (size_t c = 0; c < lines[r].size() && c < grid[r].size(); ++c) {
             char ch = lines[r][c];
-            // پیدا کردن typeId براساس symbol
+            
             int typeId = -1;
             for (int i = 0; i < Constants::GEM_TYPES; ++i) {
                 if (Random::symbolForType(i) == ch) {
