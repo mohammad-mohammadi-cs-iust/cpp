@@ -13,7 +13,7 @@ include_directories(include)
 set(SOURCES
     src/main.cpp
     src/core/Gem.cpp
-    src/core/Match.cpp
+    #src/core/Match.cpp
     src/core/Board.cpp
     src/core/GameState.cpp
     src/core/Game.cpp
