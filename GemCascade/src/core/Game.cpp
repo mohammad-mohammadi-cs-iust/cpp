@@ -206,22 +206,18 @@ void Game::handleBomb() {
 }
 
 void Game::handleRocket() {
-    ui.showMessage("Enter rocket target (row/col): ");
-    auto cmd = inputHandler.readCommand();
     
-    if (cmd.type == CommandType::UseRocket) {
-        auto affected = powerUpManager.useRocket(state, cmd.target, cmd.rocketDirection);
-        
-        for (const auto& pos : affected) {
-            state.getBoard().markEmpty(pos);
-        }
-        
-        gravityEngine.applyGravity(state.getBoard());
-        ui.renderGame(state, "Rocket used!");
-        ui.waitHalfSecond();
-        
-        resolveBoardAfterMove();
+    auto affected = powerUpManager.useRocket(state, cmd.target, cmd.rocketDirection);
+    
+    for (const auto& pos : affected) {
+        state.getBoard().markEmpty(pos);
     }
+    
+    gravityEngine.applyGravity(state.getBoard());
+    ui.renderGame(state, "Rocket used!");
+    ui.waitHalfSecond();
+    
+    resolveBoardAfterMove();
 }
 
 void Game::handleHint() {
