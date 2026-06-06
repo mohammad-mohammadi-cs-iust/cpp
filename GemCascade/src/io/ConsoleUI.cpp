@@ -128,13 +128,16 @@ void ConsoleUI::showDeadlockMessage() const {
 
 void ConsoleUI::showHint(const HintMove& hint) const {
     if (hint.exists) {
-        showMessage("Best move: (" + std::to_string(hint.first.row) + "," + 
-                   std::to_string(hint.first.col) + ") <-> (" + 
-                   std::to_string(hint.second.row) + "," + 
-                   std::to_string(hint.second.col) + 
-                   ") | Score: " + std::to_string(hint.estimatedScore));
+        std::cout << "\n" << ANSI::bold() << ANSI::green()
+                  << "✨ HINT: Move (" << hint.first.row << "," << hint.first.col 
+                  << ") <-> (" << hint.second.row << "," << hint.second.col 
+                  << ") | Estimated Score: " << hint.estimatedScore 
+                  << ANSI::reset() << "\n";
+        std::cout << ANSI::yellow() << "Press Enter to continue..." << ANSI::reset();
+        std::cin.get();
     } else {
-        showMessage("No valid moves found!");
+        std::cout << "\n" << ANSI::red() << "No valid moves found!" << ANSI::reset() << "\n";
+        std::this_thread::sleep_for(std::chrono::seconds(1));
     }
 }
 

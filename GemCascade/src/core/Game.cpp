@@ -63,7 +63,7 @@ void Game::handlePlayerCommand() {
             
         case CommandType::UseBomb:
             if (state.getBombCount() > 0) {
-                handleBomb();
+                handleBomb(cmd);
             } else {
                 ui.showMessage("No bombs available! Buy one from shop.");
             }
@@ -71,7 +71,7 @@ void Game::handlePlayerCommand() {
             
         case CommandType::UseRocket:
             if (state.getRocketCount() > 0) {
-                handleRocket();
+                handleRocket(cmd);
             } else {
                 ui.showMessage("No rockets available! Buy one from shop.");
             }
@@ -186,10 +186,7 @@ void Game::quitGame() {
     showMainMenu();
 }
 
-void Game::handleBomb() {
-    
-    ui.showMessage("Use bomb at (" + std::to_string(cmd.target.row) + "," + 
-                   std::to_string(cmd.target.col) + ")");
+void Game::handleBomb(const PlayerCommand& cmd) {
     
     auto affected = powerUpManager.useBomb(state, cmd.target);
     
@@ -198,15 +195,14 @@ void Game::handleBomb() {
     }
     
     gravityEngine.applyGravity(state.getBoard());
-    ui.renderGame(state, "Bomb used at (" + std::to_string(cmd.target.row) + 
+    ui.renderGame(state, "💣 Bomb used at (" + std::to_string(cmd.target.row) + 
                  "," + std::to_string(cmd.target.col) + ")");
     ui.waitHalfSecond();
     
     resolveBoardAfterMove();
 }
 
-void Game::handleRocket() {
-    
+void Game::handleRocket(const PlayerCommand& cmd) {
     auto affected = powerUpManager.useRocket(state, cmd.target, cmd.rocketDirection);
     
     for (const auto& pos : affected) {
@@ -214,7 +210,9 @@ void Game::handleRocket() {
     }
     
     gravityEngine.applyGravity(state.getBoard());
-    ui.renderGame(state, "Rocket used!");
+    
+    std::string direction = (cmd.rocketDirection == RocketDirection::Row) ? "row" : "col";
+    ui.renderGame(state, "🚀 Rocket used on " + direction + " " + std::to_string(cmd.index));
     ui.waitHalfSecond();
     
     resolveBoardAfterMove();

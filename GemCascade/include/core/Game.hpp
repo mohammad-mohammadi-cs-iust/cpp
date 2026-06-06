@@ -52,7 +52,7 @@ private:
     void saveGame();
     void quitGame();
     
-    void handleBomb();
-    void handleRocket();
+    void handleBomb(const PlayerCommand& cmd);
+    void handleRocket(const PlayerCommand& cmd);
     void handleHint();
 };
