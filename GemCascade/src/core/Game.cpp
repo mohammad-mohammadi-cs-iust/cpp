@@ -187,25 +187,22 @@ void Game::quitGame() {
 }
 
 void Game::handleBomb() {
-    ui.showMessage("Enter bomb target (row col): ");
-    auto cmd = inputHandler.readCommand();
     
-    if (cmd.type == CommandType::UseBomb) {
-        auto affected = powerUpManager.useBomb(state, cmd.target);
-        
-        // حذف سلول‌های متاثر
-        for (const auto& pos : affected) {
-            state.getBoard().markEmpty(pos);
-        }
-        
-        gravityEngine.applyGravity(state.getBoard());
-        ui.renderGame(state, "Bomb used at (" + std::to_string(cmd.target.row) + 
-                     "," + std::to_string(cmd.target.col) + ")");
-        ui.waitHalfSecond();
-        
-        // بررسی زنجیره‌های جدید
-        resolveBoardAfterMove();
+    ui.showMessage("Use bomb at (" + std::to_string(cmd.target.row) + "," + 
+                   std::to_string(cmd.target.col) + ")");
+    
+    auto affected = powerUpManager.useBomb(state, cmd.target);
+    
+    for (const auto& pos : affected) {
+        state.getBoard().markEmpty(pos);
     }
+    
+    gravityEngine.applyGravity(state.getBoard());
+    ui.renderGame(state, "Bomb used at (" + std::to_string(cmd.target.row) + 
+                 "," + std::to_string(cmd.target.col) + ")");
+    ui.waitHalfSecond();
+    
+    resolveBoardAfterMove();
 }
 
 void Game::handleRocket() {
